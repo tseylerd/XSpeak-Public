@@ -23,5 +23,7 @@ Here you can:
 
 ## 📣 Links
 - [App Store](https://apps.apple.com/us/app/xspeak-ai-meeting-notes/id6748146688)
+- [Website](https://xspeak.tseiler.tech)
+- [Change log](https://xspeak.tseiler.tech/whatsnew)
 
 Thank you for helping us improve 💙
